@@ -1,0 +1,1 @@
+<?php /* Partiel géré dans app/views/layouts/main.php */ ?>

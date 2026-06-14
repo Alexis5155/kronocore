@@ -1,0 +1,14 @@
+{
+    "name": "google/kronocore",
+    "description": "KronoCore Framework",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "6.9"
+    },
+    "authors": [
+        {
+            "name": "Krono",
+            "email": "krono@example.com"
+        }
+    ]
+}
